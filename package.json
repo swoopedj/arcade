@@ -1,0 +1,11 @@
+{
+  "name": "arcade",
+  "version": "1.0.0",
+  "description": "Website for browser games",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "author": "Dylan Swoope",
+  "license": "ISC"
+}
